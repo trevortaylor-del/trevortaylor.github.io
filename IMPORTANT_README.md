@@ -1,0 +1,1 @@
+This is a link to my portfolio where I will be updating and adding more to my portfolio with work that IO've done past and present This is my first time making a website for this so there will be some rough areas that will get fixed later on with newer creations. 
